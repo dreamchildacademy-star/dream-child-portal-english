@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Child – AI Parent Coach (Global Edition)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #ffffff;
+      color: #1e293b;
+      max-width: 420px;
+      width: 100%;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 22px; margin: 6px 0; color: #0f172a; }
+    p.sub { font-size: 13px; color: #475569; margin-bottom: 20px; }
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #1d4ed8;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover { background: #1e40af; }
+    #accessSection { display: none; margin-top: 15px; }
+    .coach-btn {
+      display: block;
+      background: #059669;
+      color: white;
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      margin-top: 12px;
+    }
+    .footer { font-size: 12px; color: #64748b; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="badge">GLOBAL ENGLISH EDITION</div>
+    <h1>Dream Child AI Parent Coach</h1>
+    <p class="sub">“Design the Future Before 13”<br>By <strong>A. Abuthalif</strong> (25+ Years Experience)</p>
+
+    <div id="loginSection">
+      <input type="text" id="parentName" placeholder="Your Full Name" required>
+      <input type="tel" id="parentPhone" placeholder="WhatsApp Number" required>
+      <select id="childStage">
+        <option value="0-6">Child Age: 0–6 Years (Foundation)</option>
+        <option value="7-12">Child Age: 7–12 Years (Development)</option>
+        <option value="13-19">Child Age: 13–19 Years (Growth)</option>
+      </select>
+      <button onclick="unlockCoach()">Login & Access AI Coach</button>
+    </div>
+
+    <div id="accessSection">
+      <p style="color:#059669; font-weight:700;">✅ Welcome, <span id="displayName"></span>!</p>
+      <p style="font-size:13px; color:#334155;">Click below to enter the <strong>Dream Child AI Parent Coach</strong> (Chat Only Mode).</p>
+      <a class="coach-btn" href="https://notebook.google.com/notebook/a4c2c0f3-ab07-4d76-9e32-793df56ba7b4" target="_blank">
+        🚀 Open AI Parent Coach
+      </a>
+    </div>
+
+    <div class="footer">
+      Dream Child Learning Centre • Main Road, Arasarkulam<br>
+      Guidance / Support: <strong>9865722775</strong>
+    </div>
+  </div>
+
+  <script>
+    function unlockCoach() {
+      const name = document.getElementById('parentName').value.trim();
+      const phone = document.getElementById('parentPhone').value.trim();
+      if (!name || !phone) {
+        alert("Please enter your Name and WhatsApp Number to continue.");
+        return;
+      }
+      document.getElementById('displayName').innerText = name;
+      document.getElementById('loginSection').style.display = 'none';
+      document.getElementById('accessSection').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
